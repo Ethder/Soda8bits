@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ing.Req y calidad</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@500&display=swap"
+        rel="stylesheet" />
+
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <header>
+        <h1>🍔 8 Bits 🍟</h1>
+    </header>
+
+    <main>
+
+        <div class="half">
+            <div class="label">ANTES</div>
+
+            <div class="scene">
+                <div class="character">
+                    <div class="speech-bubble">
+                        ¡Bienvenido a 8 Bits!
+                        <br />
+                        <button class="audio-button" onclick="playSound('button2')">🔊</button>
+                    </div>
+                    <img src="Multimedia/vendedor.png" alt="Vendedor Pixel Art" class="vendedor-img" />
+                </div>
+
+                <div class="character">
+                    <div class="speech-bubble">
+                        ¡Gracias!
+                        <br />
+                        <button class="audio-button" onclick="playSound('button1')">🔊</button>
+                    </div>
+                    <img src="Multimedia/cliente.png" alt="Cliente Pixel Art" />
+                </div>
+            </div>
+
+            <canvas id="drawCanvas" width="300" height="200"></canvas>
+            <button class="clear-button" onclick="clearCanvas()">Borrar Pedidos</button>
+        </div>
+
+
+        <div class="half">
+            <div class="label">ACTUAL</div>
+
+            <div class="scene">
+                <div class="character">
+                    <div class="speech-bubble">
+                        ¡Bienvenido a 8 Bits!
+                        <br />
+                        <button class="audio-button" onclick="playSound('button2')">🔊</button>
+                    </div>
+                    <img src="Multimedia/vendedor.png" alt="Vendedor Pixel Art" class="vendedor-img" />
+                </div>
+
+                <div class="character">
+                    <div class="speech-bubble" id="clientSpeech">
+                        ¡Gracias!
+                        <br />
+                        <button class="audio-button" onclick="playClientAndAddOrder()">🔊</button>
+                    </div>
+                    <img src="Multimedia/cliente.png" alt="Cliente Pixel Art" />
+                </div>
+            </div>
+
+            <div id="orderBox" class="order-box">
+                <strong>Pedidos:</strong><br />
+            </div>
+            <button class="clear-orders-button" onclick="clearOrders()">Borrar Pedidos</button>
+        </div>
+    </main>
+
+    <footer>
+        © 2025 8 Bits. Todos los derechos reservados.
+    </footer>
+
+
+    <audio id="button1" src="Multimedia/voz_femenina.mp3"></audio>
+    <audio id="button2" src="Multimedia/voz_masculina.mp3"></audio>
+
+
+    <script src="java/script.js"></script>
+</body>
+
+</html>
